@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Zapatillas Pro",
+    "description": "Zapatillas deportivas para running",
+    "code": "ZP-100",
+    "price": 49990,
+    "status": true,
+    "stock": 30,
+    "category": "calzado",
+    "thumbnails": [
+      "img/zapatillas1.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Polera DryFit",
+    "description": "Polera deportiva transpirable",
+    "code": "PD-200",
+    "price": 15990,
+    "status": true,
+    "stock": 50,
+    "category": "ropa",
+    "thumbnails": [
+      "img/polera1.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Pantalón Jogger",
+    "description": "Jogger cómodo para entrenamiento",
+    "code": "PJ-300",
+    "price": 24990,
+    "status": true,
+    "stock": 40,
+    "category": "ropa",
+    "thumbnails": [
+      "img/jogger1.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Mochila Deportiva",
+    "description": "Mochila con compartimento para notebook",
+    "code": "MD-400",
+    "price": 34990,
+    "status": true,
+    "stock": 20,
+    "category": "accesorios",
+    "thumbnails": [
+      "img/mochila1.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Guantes de Gym",
+    "description": "Guantes antideslizantes para pesas",
+    "code": "GG-500",
+    "price": 9990,
+    "status": true,
+    "stock": 60,
+    "category": "accesorios",
+    "thumbnails": [
+      "img/guantes1.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Botella de Agua 1L",
+    "description": "Botella reutilizable libre de BPA",
+    "code": "BA-600",
+    "price": 5990,
+    "status": true,
+    "stock": 100,
+    "category": "accesorios",
+    "thumbnails": [
+      "img/botella1.jpg"
+    ]
+  }
+]
