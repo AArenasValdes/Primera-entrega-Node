@@ -1,6 +1,6 @@
 import fs from "fs/promises";
 
-export default class productManager{
+export default class ProductManager{
     constructor(path){
         this.path = path;
     }
